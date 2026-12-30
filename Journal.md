@@ -36,9 +36,9 @@ Here's some inspo pics of what I'm going for:
 
 I've started on the schematic and got a solid bit done, I've gotten 16MB of flash instead of 2MB so that I can store more programs and later it might come in handy for thing's such as more sound effects, sprites and games that demand more storage.
 
-It's been a while since I've used the RP2040 so I read quite a lot of the [RP2040 Hardware Design Documentation](https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008279-DS-2-hardware-design-with-rp2040.pdf) and the [RP2040 Datasheet](https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008371-DS-3-rp2040-datasheet.pdf).
+It's been a few months since I used a RP2040 so I read quite a lot of the [RP2040 Hardware Design Documentation](https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008279-DS-2-hardware-design-with-rp2040.pdf) and the [RP2040 Datasheet](https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008371-DS-3-rp2040-datasheet.pdf).
 
-Last time I used the RP2040, the decoupling capacitors became ridiculously cramped and it was NOT a pleasant sight. This time I've decided to make a few compromises in terms of decoupling.
+Last time I used the RP2040, the decoupling capacitors became ridiculously cramped and it was NOT a pleasant sight. This time I've decided to make a few compromises in terms of decoupling. 
 
 ![RP2040 decoupling caps](https://cdn.hackclub.com/01a2c7f3-cda3-7384-a9d7-5372fda8c601/snip-2026-12-30_17-16-07.png)
 
