@@ -54,5 +54,7 @@ The receptacle + linear regulator routing was quite smooth and I learnt that the
 
 I learnt quite a bit about crystals such as the drive limiting resistors and how some crystals have inbuilt capacitors while mine has external caps.
 
+I've been quite silly aswell since I forgot to capitalise some of the local labels and their case sensitive also kept in 5k resistors instead of 5.1k so I spent around 20 minutes going back and running ERC + Changing small mistakes. 
+
 You can find the schematic PDF of what has been done sofar [here](https://cdn.hackclub.com/01a2c7ee-01c2-7628-a1ee-b1ce5dee453e/Nontendo%20Button.pdf).
 
